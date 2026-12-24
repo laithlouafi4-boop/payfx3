@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"payfx","version":"1.0.0","name":"PayFX","environment":"client",
+"entrypoints":{"client":["payfx.PayFx"]},
+"depends":{"fabricloader":">=0.18.1","minecraft":"1.21.11","fabric-api":"*"}}
